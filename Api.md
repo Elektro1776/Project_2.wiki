@@ -2,6 +2,9 @@
 **shibby**
 
 ## We will start with the auth side of the api since thats were we are really starting out.
+End points:
+ * [/auth/gitlab](https://github.com/Elektro1776/Project_2/wiki/Api)
+
 
   `/auth/gitlab` Authorizes user using the oAuth2 gitlab login with the passport-gitlab2 strategy.
 
